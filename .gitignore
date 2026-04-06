@@ -1,0 +1,118 @@
+# ================================
+# Claude Code — Personal / Local
+# ================================
+CLAUDE.local.md
+.claude/settings.local.json
+.mcp.json
+.specs/
+
+# ================================
+# Secrets and Environment
+# ================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.secrets
+.secrets.baseline
+
+# ================================
+# Dependencies
+# ================================
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pip/
+*.egg-info/
+.eggs/
+
+# ================================
+# Build Output
+# ================================
+dist/
+build/
+out/
+*.tsbuildinfo
+.next/
+.nuxt/
+.output/
+.turbo/
+*.js.map
+
+# ================================
+# Testing and Coverage
+# ================================
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+.vitest-cache/
+test-output.json
+junit.xml
+*.lcov
+
+# ================================
+# IDE and Editors
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# ================================
+# OS Files
+# ================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ================================
+# Logs
+# ================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ================================
+# Temporary Files
+# ================================
+tmp/
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# ================================
+# Package Managers
+# ================================
+# Uncomment the lock file you do NOT use:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lock
+
+# ================================
+# Security Tool Output
+# ================================
+.semgrep/
+.semgrep_logs/
+sonar-project.properties
+.scannerwork/

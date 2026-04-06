@@ -1,0 +1,22 @@
+# Personal Overrides
+<!-- Copy this file to CLAUDE.local.md and customize it. It is gitignored. -->
+
+## My Setup
+- Terminal: (your terminal)
+- Editor: (your editor)
+- OS: (your OS)
+
+## Local Environment
+- Dev server: http://localhost:3000
+- API: http://localhost:8080
+- Database: localhost:5432
+
+## Personal Preferences
+<!-- Add any preferences that differ from the team conventions -->
+- I prefer (your preference)
+
+## MCP Servers
+<!-- Note which MCP servers you have configured locally -->
+- GitHub: configured
+- Jira: configured
+- Slack: not configured

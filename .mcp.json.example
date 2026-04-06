@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "_setup": "Run: claude mcp add --transport http github https://api.githubcopilot.com/mcp/"
+    },
+    "atlassian": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v1/sse",
+      "_setup": "Run: claude mcp add --transport http atlassian https://mcp.atlassian.com/v1/sse — covers both Jira and Confluence"
+    },
+    "slack": {
+      "type": "http",
+      "url": "https://mcp.slack.com/sse",
+      "_setup": "Run: claude mcp add --transport http slack https://mcp.slack.com/sse"
+    },
+    "notion": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp",
+      "_setup": "Run: claude mcp add --transport http notion https://mcp.notion.com/mcp"
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "_setup": "Run: claude mcp add context7 -- npx -y @upstash/context7-mcp"
+    },
+    "tavily": {
+      "command": "npx",
+      "args": ["-y", "tavily-mcp"],
+      "env": {
+        "TAVILY_API_KEY": "YOUR_API_KEY_HERE"
+      },
+      "_setup": "Run: claude mcp add tavily -- npx -y tavily-mcp — then set TAVILY_API_KEY in env"
+    }
+  }
+}
